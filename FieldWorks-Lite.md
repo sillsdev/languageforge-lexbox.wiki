@@ -3,7 +3,7 @@
 ![image](https://github.com/user-attachments/assets/68cf31e5-1c4f-4183-8656-259c84144539)
 
 ## About
-* this is very much an alpha, so make sure your data is backed up first if it's important.
+* **this is very much an alpha, so make sure your data is backed up first if it's important.**
 * The landing page should have a simple list of all your FW projects (right now it's hard coded to list each folder in 'C:\ProgramData\SIL\FieldWorks\Projects'), click the open button with the FW icon and it will open the editor on the page.
 * When working with this editor all changes are saved automatically once you finish editing a field (once the text field loses focus)
 * all entries created will have the Morph type of stem (root in the build above), we can change that default if something else makes more sense, but I don't think it makes sense to expose that in a simple tool like this.
