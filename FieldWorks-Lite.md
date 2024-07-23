@@ -9,3 +9,7 @@
 * There are buttons to reorder senses and example sentences, however those changes don't get saved right now.
 * Sorting of entries is by headword, we may consider adding other sort options in the future
 * The little book button to the left of the filter bar shows a list of exemplar characters and will let you filter by those.
+
+## Bug reports
+* logs can be found in `%appdata%\SIL\FwLiteDesktop\Data` or `C:\Users\{username}\AppData\Roaming\SIL\FwLiteDesktop\Data`
+* there are 2 files, app.log and web-app.log, be sure to send both.
