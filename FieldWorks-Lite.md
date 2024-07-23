@@ -1,6 +1,6 @@
 
+[Download](https://github.com/sillsdev/languageforge-lexbox/actions/runs/10055942149/artifacts/1729638022)
 ![image](https://github.com/user-attachments/assets/68cf31e5-1c4f-4183-8656-259c84144539)
-
 
 ## About
 * this is very much an alpha, so make sure your data is backed up first if it's important.
