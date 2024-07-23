@@ -1,3 +1,7 @@
+
+![image](https://github.com/user-attachments/assets/68cf31e5-1c4f-4183-8656-259c84144539)
+
+
 ## About
 * this is very much an alpha, so make sure your data is backed up first if it's important.
 * The landing page should have a simple list of all your FW projects (right now it's hard coded to list each folder in 'C:\ProgramData\SIL\FieldWorks\Projects'), click the open button with the FW icon and it will open the editor on the page.
