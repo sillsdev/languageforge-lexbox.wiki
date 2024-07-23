@@ -11,5 +11,6 @@
 * The little book button to the left of the filter bar shows a list of exemplar characters and will let you filter by those.
 
 ## Bug reports
-* logs can be found in `%appdata%\SIL\FwLiteDesktop\Data` or `C:\Users\{username}\AppData\Roaming\SIL\FwLiteDesktop\Data`
+* logs can be found in `%appdata%\SIL\FwLiteDesktop\Data`
+`C:\Users\{username}\AppData\Roaming\SIL\FwLiteDesktop\Data`
 * there are 2 files, app.log and web-app.log, be sure to send both.
