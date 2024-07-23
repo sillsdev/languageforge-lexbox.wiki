@@ -1,5 +1,5 @@
 
-[Download v2024-23-07](https://github.com/sillsdev/languageforge-lexbox/actions/runs/10055942149/artifacts/1729638022)
+[Download v2024-07-23](https://github.com/sillsdev/languageforge-lexbox/actions/runs/10055942149/artifacts/1729638022)
 ![image](https://github.com/user-attachments/assets/68cf31e5-1c4f-4183-8656-259c84144539)
 
 ## About
