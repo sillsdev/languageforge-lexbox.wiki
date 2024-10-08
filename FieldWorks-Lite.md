@@ -2,8 +2,7 @@ Share this at https://lexbox.org/fw-lite
 
 ![image](https://github.com/user-attachments/assets/68cf31e5-1c4f-4183-8656-259c84144539)
 
-## Download Windows version
-[Download v2024-07-31](https://github.com/sillsdev/languageforge-lexbox/releases/download/v2024-07-31-dcb4fc92/fw-lite-unpackaged.zip)
+## [Download](https://github.com/sillsdev/languageforge-lexbox/releases/tag/v2024-10-07-4a029e78)
 
 ## About
 * **This is very much an alpha, so make sure your data is backed up first if it's important.**  If you use Lexbox S/R, then your data is already backed up and you're good.
