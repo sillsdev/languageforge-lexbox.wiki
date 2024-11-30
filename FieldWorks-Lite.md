@@ -2,7 +2,7 @@ Share this at https://lexbox.org/fw-lite
 
 ![image](https://github.com/user-attachments/assets/68cf31e5-1c4f-4183-8656-259c84144539)
 
-## [Download](https://github.com/sillsdev/languageforge-lexbox/releases/tag/v2024-10-21-aac22847)
+## [Download](https://github.com/sillsdev/languageforge-lexbox/releases/download/v2024-11-27-c54f64d1/FwLiteDesktop.msixbundle)
 at the bottom you will find a list of 'Assets', for windows you probably want to download FwLiteDesktop.msixbundle which is the Windows installer
 
 ## About
